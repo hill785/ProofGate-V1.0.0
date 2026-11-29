@@ -1,4 +1,36 @@
 # ProofGate-V1.0.0 # 🔒 ProofGate
+*# ProofGate-V1.0.0
+FOREVERMORE™ / ProofGate + QUITNLOCK™ + AuditTrailEmbed
+
+CHECK -> LOCK + EXECUTE -> PROVE FOREVER
+
+## Files
+- `demo.py` — run the combo demo
+- `__manifest.json` — lineage + wallets + seals
+- `LICENSE` — All Rights Reserved, verification use only
+- `ARCHITECTURE.md` — how combo works
+
+## Lineage
+Originator: G. Dzubinsky Snr aka Alecander Hill
+Canonical Wallet: 0x9e223F20022580739060d5511445C727f51Ee81e
+Proof Wallet: 0x65f01815D18787e975D3439f480d49e9cb8E98F2
+Royalties Wallet: 0x6D0dD74213D4b52B09b82D3a0888B3a14CD5Dd01
+Royalties Rate: 5%
+DAO Seals: MintProofDAO 436351437, LedgerProofDAO 430
+
+## Enforcement
+QUITNLOCK deterministic lock enforced
+No copying, forking, mirroring, mimicking, or reverse engineering.
+
+## How to verify
+python demo.py
+Owner = executes + trail hash
+Fake = QUIT, no execution, no trail
+
+## License
+© 2026 G. Dzubinsky Snr aka Alecander Hill.
+Berne Convention protected. EU, Tallinn, Harju.
+See LICENSE.
 
 **ProofGate** is a sovereign cyber‑security primitive: a gate that only opens when cryptographic proof is verified.  
 It fuses **Zero‑Trust Verifier** with **QUITNLOCK deterministic locks**, producing evidence‑grade proof of identity, intent, and authority.
@@ -121,3 +153,5 @@ sha256sum capsule_manifest.json
 
 sha512sum capsule_manifest.json
 # Expected: ce3dbe7968f1434a0811ccb4fe88584ad2429bd50e6d6f96fa950ae814b0ac0baa6820260f7de0f0e3e11fa5703d00eaf0ffe68748b70797ac3c12a5d200a37e
+
+*Contact: gdzubinskysnr@tutamail
