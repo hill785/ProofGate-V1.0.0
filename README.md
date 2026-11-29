@@ -121,7 +121,9 @@ Releases ## 📦 Releases
   Includes capsule manifest, lineage seals, verification scripts, and licensing.
 ## 📂 Repository Structure
 - `capsule_manifest.json` → Canonical digest and ProofGate clause  
-- `LICENSE` → Open Source (Apache 2.0 + Sovereign Addendum)  
+- `LICENSE` -> All Rights Reserved, Verification use only
+- No copying, forking, mirroring, mimicking, or reverse engineering, republishing, decompiling.
+- 
 - `LICENSE_COMMERCIAL.md` → Commercial SaaS license with royalties enforcement  
 - `SCHEMA.md` → Documentation of repo structure and enforcement rules  
 - `verify.sh` → Digest + Etherscan verification script  
